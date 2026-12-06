@@ -2,7 +2,7 @@
 **Candidate Name:** Deepak Singh Solanki  
 **Institution & Roll Identifier:** VIT Bhopal University | 23BAI10949  
 **GitHub Repository Link:** https://github.com/Deepak-Solanki04/Adversarial-Market-Making-Agent  
-**Target Commit Hash:** [Pending commit]
+**Target Commit Hash:** `c0824e4bd397e7c1e60351c0f55e03236f15cd68` (frozen code commit)
 
 ---
 
