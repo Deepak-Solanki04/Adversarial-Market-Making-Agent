@@ -1,0 +1,19 @@
+[build-system]
+requires = ["setuptools==65.5.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "adversarial-market-maker"
+version = "1.0.0"
+description = "Adversarial-resilient automated market-making agent with VPIN toxic flow detection, Avellaneda-Stoikov quoting, and deterministic LOB simulation."
+readme = "README.md"
+requires-python = ">=3.11,<3.12"
+dependencies = [
+    "numpy==2.3.1",
+]
+
+[project.scripts]
+amm-run = "amm.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
